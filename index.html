@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style/all.min.css">
+    <title>Document</title>
+</head>
+<body class="body">
+    <nav class="navbar d-flex justify-content-around">
+        <div class="d-flex ">
+            <div class="icon p-2">
+                <i class="fa-solid fa-utensils m-auto text-light"></i>
+
+            </div>
+            <div class="navhead mx-3">
+                <h2>Whats for dinner</h2>
+                <p>Your daily meal inspiration</p>
+
+            </div>
+        </div>
+        <div>
+
+        </div>
+        <div class="nav-i d-flex gap-4 ">
+            <i class=" m-auto fa-regular fa-bookmark"></i>
+            <i class="m-auto fa-solid fa-clock-rotate-left"></i>
+            <i class="m-auto fa-solid fa-gear"></i>
+            <img class="m-auto rounded-circle  img " src="imgs/avatar3.png" alt="">
+        </div>
+
+    </nav>
+
+    <main class="d-flex gap-3">
+        <div id="m1"  class="cardl d-flex gap-5  flex-row">
+            <div style="background-image:' ${arr[0].image};'" class="rounded-start-4 disimg h-100 p-4" style="width: 30%; ">
+                <div class="bg-light p-1 rounded-4 w-50" ><i class=" text-warning fa-solid fa-star"></i> 4.7 (367 reviews)</div>
+                <div class="d-flex gap-4 bg-white justify-content-center p-4 rounded-4 prop">
+                     <div class="text-center">
+                <i class="text-warning fa-solid fa-clock"></i>
+                <p>Prep Time</p>
+                <strong>15 min</strong>
+            </div>
+
+            <div class="text-center">
+                <i class="text-danger fa-solid fa-fire-burner"></i>
+                <p>Cook Time</p>
+                <strong>20 min</strong>
+            </div>
+
+            <div class="text-center">
+                <i class="text-primary fa-solid fa-users"></i>
+                <p>Servings</p>
+                <strong>2 people</strong>
+            </div>
+        </div>
+    </div>
+    <div> <div class="recipe-content w-100">
+
+        <div class="tags">
+            <span>Easy</span>
+            <span>Asian</span>
+        </div>
+
+        <h1>Teriyaki Chicken Bowl</h1>
+
+        <p class="description">
+            Sweet and savory chicken over rice with vegetables
+        </p>
+
+        <div class="tabs " id="btn1">
+            <button onclick="ing()">Ingredients</button>
+            <button onclick="ins()">Instructions</button>
+            <button onclick="nu()"> Nutrition</button>
+            <button onclick="ch()">Chef's Tip</button>
+
+        </div>
+        <div id="sel">
+           
+            </div>
+
+
+
+        </div>
+        <hr>    
+
+        <button style="background: orangered;" onclick="random1()" class="btn  rounded-4">⟳ Try Another Recipe</button>
+
+    </div></div>
+
+        </div>
+    </main>
+
+
+    <script src="./script/index.js"></script>
+    <script src="./bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>
